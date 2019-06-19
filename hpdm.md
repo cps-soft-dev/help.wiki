@@ -1,1 +1,1 @@
-https://www.vdnieuwenhof.eu/2016/03/hp-device-manager-deploy-programs-to-thin-clients/
+[hp-device-manager-deploy-programs-to-thin-clients](https://www.vdnieuwenhof.eu/2016/03/hp-device-manager-deploy-programs-to-thin-clients/)
